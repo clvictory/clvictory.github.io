@@ -34,11 +34,12 @@ redirect_from:
   10. 横向课题，钢制安全壳水膜覆盖率图像识别与分析系统开发及测试，2021.01-2021.12 （主持）
 
 # 📝 学术论文 {#publications}
-- D. Li, J. Yang, Z. Lu, **L. Chen***, D. Zhai and Y. Xia. Disentangling Noisy 6-DoF Grasps: A Synergistic Strategy of Manifold Rectification and Orientation Arbitration, IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 2026. Accepted.
+- Z. Lu#, **L. Chen**#, H. Li, Y. Li, N. Lepora and C. Yang*. Design, Fabrication and Control of A Multifunctional Tactile Gripper for Human-like Grasping and Pinching, The International Journal of Robotics Research, 2026, DOI: 10.1177/02783649261504460. (Accepted)
+- D. Li, J. Yang, Z. Lu, **L. Chen***, D. Zhai and Y. Xia. Disentangling Noisy 6-DoF Grasps: A Synergistic Strategy of Manifold Rectification and Orientation Arbitration, IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 2026, pp: 9699-9706.
 - J. Yang, H. Ning, C. Shang, X. Guo, H. Geng, **L. Chen*** and Q. Shen. DPNet: Dynamic Pyramid-aided Adaptive Feature Aggregation for Hyperspectral Image Classification under Adversarial Attacks, Knowledge-Based Systems, 2026, 351: 116744.
 - M. Cheng, X. Hu, J. Zhang, J. Yang, **L. Chen***, D. Zhai and Y. Xia. LLEGrasp: A Brain-Inspired Embodied Grasping Framework via LLM-Guided Frequency Disentanglement in Low-Light Scenes, Frontiers of Computer Science, 2026, DOI: 10.1007/s11704-026-60497-x.
 - H. Nie, F. Cao, **L. Chen**, F. Chen, Y. Zou and J. Yu*. Few-Shot Identity Adaptation for 3D Talking Heads via Global Gaussian Field, IEEE International Conference on Multimedia and Expo (ICME), 2026. Accepted.
-- L. Lv, Q. Guo, L. Zhang, L. Du, B. Jiang, **L. Chen**, Xinyan Liang*, Uncertainty-Guided View-Strength-Aware Feature Utilization for Multi-View Classification, Proceedings of the AAAI Conference on Artificial Intelligence, 2026, 40(29): 24198-24206.
+- L. Lv, Q. Guo, L. Zhang, L. Du, B. Jiang, **L. Chen**, Xinyan Liang*. Uncertainty-Guided View-Strength-Aware Feature Utilization for Multi-View Classification, Proceedings of the AAAI Conference on Artificial Intelligence, 2026, 40(29): 24198-24206.
 - **L. Chen**, Z. Li, Z. Zhao, Z. Lu*, H. Wang and C. Yang. Efficient Visual Manipulation Relationship Reasoning with Relationship Attention and Sparse Graph in Robotic Grasping, IEEE Transactions on Automation Science and Engineering, 2026, 23: 5714-5731.
 - W. Xie, Z. Lu, J. Liu, J. Yang, **L. Chen*** and C. Yang. TacTip-based Dynamic Contact Force Estimation with Sequential Tactile Images and Its Applications to Robotic Force Tracking. International Conference on Robotics and Automation (ICRA), 2026, pp: 18132-18139.
 - **L. Chen**, C. Yang, Z. Wang, Y. Wang, X. Liang* and Y. Qian. Learning Invariant Grasping Features via Scene Prototypes and Structure Priors in Robotic Manipulation. IEEE Transactions on Automation Science and Engineering, 2026, 23: 3877-3888.
