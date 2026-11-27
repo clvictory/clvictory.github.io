@@ -34,7 +34,7 @@ redirect_from:
   10. 横向课题，钢制安全壳水膜覆盖率图像识别与分析系统开发及测试，2021.01-2021.12 （主持）
 
 # 📝 学术论文 {#publications}
-- Z. Lu#, **L. Chen**#, H. Li, Y. Li, N. Lepora and C. Yang*. Design, Fabrication and Control of A Multifunctional Tactile Gripper for Human-like Grasping and Pinching, The International Journal of Robotics Research, 2026, DOI: 10.1177/02783649261504460. (Accepted)
+- Z. Lu#, **L. Chen**#, H. Li, Y. Li, N. Lepora and C. Yang*. Design, Fabrication and Control of A Multifunctional Tactile Gripper for Human-like Grasping and Pinching, The International Journal of Robotics Research, 2026, DOI: 10.1177/02783649261504460.
 - D. Li, J. Yang, Z. Lu, **L. Chen***, D. Zhai and Y. Xia. Disentangling Noisy 6-DoF Grasps: A Synergistic Strategy of Manifold Rectification and Orientation Arbitration, IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 2026, pp: 9699-9706.
 - J. Yang, H. Ning, C. Shang, X. Guo, H. Geng, **L. Chen*** and Q. Shen. DPNet: Dynamic Pyramid-aided Adaptive Feature Aggregation for Hyperspectral Image Classification under Adversarial Attacks, Knowledge-Based Systems, 2026, 351: 116744.
 - M. Cheng, X. Hu, J. Zhang, J. Yang, **L. Chen***, D. Zhai and Y. Xia. LLEGrasp: A Brain-Inspired Embodied Grasping Framework via LLM-Guided Frequency Disentanglement in Low-Light Scenes, Frontiers of Computer Science, 2026, DOI: 10.1007/s11704-026-60497-x.
